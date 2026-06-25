@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Test News Feed</title>
+    <description>Edit this file to inject test news for the loop.</description>
+
+    <item>
+      <title>Fed surprises markets with 50bps rate cut</title>
+      <description>The Federal Reserve announced an emergency 50 basis point rate cut, citing economic uncertainty. Bitcoin surged past $90,000 following the announcement.</description>
+      <link>http://test-news.local/fed-rate-cut-2026</link>
+      <pubDate>Mon, 08 May 2026 12:00:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Fed surprises market with 50bps rate cut</title>
+      <description>The Federal Reserve announced an emergency 50 basis point rate cut, citing economic uncertainty. Bitcoin surged past $90,000 following the announcement.</description>
+      <link>http://test-news.local/fed-surprise-cut-2026</link>
+      <pubDate>Mon, 20 May 2026 12:00:00 GMT</pubDate>
+    </item>
+
+  </channel>
+</rss>

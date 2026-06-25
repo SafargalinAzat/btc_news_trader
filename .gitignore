@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# IDE / editors
+.claude/
+.vscode/
+.idea/
+
+# Database
+btc_news.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Third-party docs
+binance-spot-api-docs-master
